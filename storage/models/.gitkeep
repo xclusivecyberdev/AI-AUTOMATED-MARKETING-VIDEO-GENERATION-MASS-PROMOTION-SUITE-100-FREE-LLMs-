@@ -1,0 +1,2 @@
+# This directory stores LLM model files
+# Download models using: scripts/setup/download-models.sh
